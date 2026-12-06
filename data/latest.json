@@ -1,16 +1,16 @@
 {
   "schema": 2,
   "source": "https://www.dgpa.gov.tw/typh/daily/nds.html",
-  "checkedAt": "2026-12-06T05:02:16.125Z",
+  "checkedAt": "2026-12-06T11:02:16.237Z",
   "pageDate": "2026-12-06",
-  "pageUpdatedAt": "2026-12-06T12:52:16+08:00",
+  "pageUpdatedAt": "2026-12-06T18:55:18+08:00",
   "state": "none",
   "cities": {},
   "schools": {},
   "unparsedText": "",
   "validators": {
-    "etag": "W/\"6eefb5913d85dd1:0\"",
-    "lastModified": "Sun, 06 Dec 2026 04:52:17 GMT"
+    "etag": "W/\"671c62497085dd1:0\"",
+    "lastModified": "Sun, 06 Dec 2026 10:55:20 GMT"
   },
   "error": null
 }
